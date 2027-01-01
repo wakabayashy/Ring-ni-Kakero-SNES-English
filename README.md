@@ -1,6 +1,6 @@
 # Ring ni Kakero — English Translation (SNES / Super Famicom)
 
-**Public Release Candidate 1.0 — January 1, 2027**
+**Public Release — RC 1.0 — January 1, 2027**
 
 An English fan translation of the 1998 Super Famicom boxing game based on Masami Kurumada's manga, Ring ni Kakero.
 
